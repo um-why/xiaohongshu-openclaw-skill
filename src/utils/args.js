@@ -319,6 +319,13 @@ function buildHelp(schema, usage, examples = []) {
     lines.push(`  ${flag}\t${alias}\t${placeholder}\t${def.desc}${defHint}`);
   }
   lines.push("  --help\t-h\t\t显示帮助信息");
+  lines.push("  --version\t-V\t\t打印技能版本（stdout）后退出");
+  lines.push(
+    "  --doctor\t\t\t检查 Node / TOKEN 格式 / HTTPS 连通（不创建计费任务）",
+  );
+  lines.push(
+    "  --dry-run\t\t\t只校验参数并打印 request 信封，不创建任务、不消耗额度",
+  );
   lines.push(
     "  --json-args\t\t<json>\t一次性传入全部参数的 JSON 对象（与其它 flag 互斥；键名用 keyword/url/sort 等，不用 --keyword）",
   );

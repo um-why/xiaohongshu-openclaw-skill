@@ -4,6 +4,8 @@
 
 ## 环境
 
+- 发布前自检：`npm run check`。只想核对参数：`--dry-run`。版本：`--version`。装好后：`--doctor`（不建任务）。样例信封：`examples/`。
+
 - Node.js 16.14.0+，Windows / Linux / macOS；必需环境变量 `GUAIKEI_API_TOKEN`（16–256 位字母、数字、下划线或连字符）。
 - Windows cmd：`set GUAIKEI_API_TOKEN=你的TOKEN`
 - Windows PowerShell：`$env:GUAIKEI_API_TOKEN="你的TOKEN"`

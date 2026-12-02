@@ -1,10 +1,10 @@
 # 📕 小红书洞察与竞品分析助手｜关键词搜索 · 笔记详情 · 评论舆情 · 博主作品（无需登录 / 不封号）
 
-> **💡 一句话价值**：给一个关键词或一条链接，拿回小红书公开笔记、评论和博主数据——直接输出结构化 JSON。做爆款选题、盯竞品、筛 KOL、读评论区，不用再手工刷一小时再记点赞。
+> **💡 一句话价值**：给一个关键词或一条链接，拿回小红书公开笔记、评论和博主数据——直接输出结构化 JSON。做公开内容研究、爆款选题、对标账号、筛 KOL、评论区观点归纳，不用再手工刷一小时再记点赞。返回的是接口当次快照，时效性以接口为准。
 
-**只读公开数据 · 不登录你的小红书账号 · 按量最多 1 万条；包月搜索 / 作品 / 评论分别最多 40 / 30 / 20 · 装进 Agent 就能用口语化指令获取数据**
+**只读公开数据 · 不登录你的小红书账号 · 不采集私信/手机号/微信号等非公开联系方式 · 按量最多 1 万条；包月搜索 / 作品 / 评论分别最多 40 / 30 / 20 · 装进 Agent 就能用口语化指令获取数据**
 
-**维护状态**：持续更新中，当前版本 `1.2.4`，[更新日志](references/changelog.md)。Agent 执行卡见 [SKILL.md](SKILL.md)。
+**维护状态**：持续更新中，当前版本 `1.2.5`，[更新日志](references/changelog.md)。Agent 执行卡见 [SKILL.md](SKILL.md)。安全与隐私见 [SECURITY.md](SECURITY.md)。
 
 👉 开通 [小红书数据 TOKEN](https://www.guaikei.com)
 
@@ -275,3 +275,6 @@ node src/xiaohongshu/post-cli.js --url "https://www.xiaohongshu.com/user/profile
 去[小红书洞察分析助手官网](https://www.guaikei.com) 开通 TOKEN
 
 问题反馈 [GitHub Issues](https://github.com/um-why/xiaohongshu-openclaw-skill/issues)
+
+
+发布前跑 `npm run check`；无 TOKEN 时可先 `--dry-run`；样例见 `examples/`。

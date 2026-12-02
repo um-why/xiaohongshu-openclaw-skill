@@ -96,6 +96,11 @@ function mapBackendApiError(errcode, errmsg) {
     return e;
   }
 
+  // 查询未完成：errcode 1。保留 code "1"，轮询把它当成处理中，次数用尽再变成 TIMEOUT
+  if (errcode === 1) {
+    return new ApiError("1", msg || "处理中, 请稍后", false);
+  }
+
   const detail = msg
     ? `${msg}（上游 errcode=${errcode}）`
     : `上游返回未映射业务码 errcode=${errcode}`;

@@ -1,0 +1,17 @@
+{
+  "_comment": "示例数据，非实时结果。--dry-run 只校验参数。",
+  "status": "dry_run",
+  "error_code": "DRY_RUN_OK",
+  "message": "参数校验通过；未创建任务、未消耗额度",
+  "request": {
+    "command": "search",
+    "keyword": "露营装备",
+    "limit": 10
+  },
+  "metadata": {
+    "skill_version": "1.2.5",
+    "runtime_version": "22.x",
+    "execution_time": 5
+  },
+  "results": null
+}

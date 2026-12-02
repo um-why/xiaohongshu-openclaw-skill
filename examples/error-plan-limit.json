@@ -1,0 +1,17 @@
+{
+  "_comment": "示例数据，非实时结果。PLAN_LIMIT 退出码 1。",
+  "status": "error",
+  "error_code": "PLAN_LIMIT",
+  "message": "当前 TOKEN 套餐单次条数超限",
+  "request": {
+    "command": "search",
+    "keyword": "露营装备",
+    "limit": 999
+  },
+  "metadata": {
+    "skill_version": "1.2.5",
+    "runtime_version": "22.x",
+    "execution_time": 200
+  },
+  "results": null
+}

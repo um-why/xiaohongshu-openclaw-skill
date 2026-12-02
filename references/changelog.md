@@ -1,5 +1,14 @@
 # 技能更新日志
 
+## v1.2.5
+
+- 修复查询 `errcode=1`（处理中）被映射成 `API_ERROR`、轮询误走「重试」且耗尽不抛 `TIMEOUT` 的问题；现保留内部码 `1` → `pending`，次数用尽仍为 `TIMEOUT`。
+- 工程闸门：`npm test` / `npm run validate`（`src/tools/pack-validate.js` + `check-version.js`）。
+- CLI 支持 `--dry-run` / `--version` / `--doctor`（不创建计费任务）。
+- 新增 `examples/` 脱敏样例信封。
+- `package.json` 补 `files` 与 `test` / `validate` / `check` 脚本。
+- 新增 [SECURITY.md](../SECURITY.md)：唯一外联域名、TOKEN 边界、默认不落盘、只读公开数据。
+
 ## v1.2.4
 
 - 精简 frontmatter：删除顶层/`metadata` 的 `category` 与 `metadata.keywords`；有价值词并入精简 `tags`（触发仍以顶层 `description` 为准）。

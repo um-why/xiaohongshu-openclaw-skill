@@ -1,7 +1,7 @@
 {
   "name": "xiaohongshu-tool",
-  "version": "1.2.4",
-  "description": "小红书公开数据只读技能。关键词搜笔记、笔记详情、评论舆情、博主作品与粉丝数据，输出 JSON。用于选题、竞品、KOL 筛选。",
+  "version": "1.2.5",
+  "description": "小红书公开数据只读技能。关键词搜笔记、笔记详情、评论舆情、博主作品与粉丝数据；适合公开内容研究、选题洞察、对标账号与评论区观点归纳。输出 JSON。",
   "keywords": [
     "小红书",
     "xhs",
@@ -31,14 +31,22 @@
     "src",
     "assets",
     "references",
+    "examples",
+    "tests",
     "SKILL.md",
     "readme.md",
-    "LICENSE"
+    "LICENSE",
+    "SECURITY.md",
+    "package.json"
   ],
   "scripts": {
     "search": "node src/xiaohongshu/search-cli.js",
     "detail": "node src/xiaohongshu/detail-cli.js",
     "post": "node src/xiaohongshu/post-cli.js",
-    "comment": "node src/xiaohongshu/comment-cli.js"
+    "comment": "node src/xiaohongshu/comment-cli.js",
+    "test": "node --test tests/args.test.js tests/backendCodes.test.js tests/cli-gates.test.js",
+    "check-version": "node src/tools/check-version.js",
+    "validate": "node src/tools/pack-validate.js",
+    "check": "node src/tools/pack-validate.js"
   }
 }

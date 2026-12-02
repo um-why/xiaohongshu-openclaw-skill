@@ -35,4 +35,5 @@ function skillKey(token) {
 
 module.exports = {
   skillKey,
+  isValidToken,
 };

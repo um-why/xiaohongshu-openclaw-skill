@@ -1,0 +1,17 @@
+{
+  "_comment": "示例数据，非实时结果。空结果退出码仍为 0。",
+  "status": "empty",
+  "error_code": "NO_MATCH",
+  "message": "没有找到匹配结果",
+  "request": {
+    "command": "search",
+    "keyword": "露营装备",
+    "limit": 10
+  },
+  "metadata": {
+    "skill_version": "1.2.5",
+    "runtime_version": "22.x",
+    "execution_time": 800
+  },
+  "results": null
+}

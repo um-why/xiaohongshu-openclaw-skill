@@ -14,7 +14,7 @@ stdout 只有一份统一信封（成功 / 空结果 / 错误结构相同）：
   "timestamp": "2026/10/22 15:16:11",
   "request": { "command": "search", "keyword": "露营装备", "limit": 20 },
   "metadata": {
-    "skill_version": "1.2.4",
+    "skill_version": "1.2.5",
     "runtime_version": "22.x",
     "execution_time": 34210
   },

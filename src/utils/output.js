@@ -138,6 +138,7 @@ function emitUncaught(command, error) {
 module.exports = {
   writeJson,
   writeJsonAndExit,
+  buildEnvelope,
   buildSuccessEnvelope,
   finishSuccess,
   emitError,
